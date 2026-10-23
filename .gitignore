@@ -1,0 +1,10 @@
+
+target/
+dbt_packages/
+logs/
+.csv
+.parquet
+.json
+.PNG
+.tfstate
+.ipynb_checkpoints/
