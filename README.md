@@ -1,5 +1,4 @@
-# Spotify Data Engineering Pipeline
-
+# Spotify Data Engineering Pipeline :)
 An end-to-end data engineering project that processes Spotify track data and explores a cloud-based data pipeline using Python, Prefect, Google Cloud Platform, Terraform, BigQuery, and Looker Studio.
 
 ## Project Overview
